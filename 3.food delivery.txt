@@ -1,0 +1,73 @@
+3.
+package assignment3;
+import java.util.Stack;
+class fooddeli
+{
+	Stack <Integer> s1=new Stack<>(); 
+	Stack <Integer> s2=new Stack<>(); 
+	void addorder(int i)
+	{
+		s1.push(i);
+	}
+	public int serve()
+	{
+		if(s2.isEmpty())
+		{
+			while(!s1.isEmpty())
+			{
+				s2.push(s1.pop());
+			}
+		}
+		if(!s2.isEmpty())
+		{
+			return s2.pop();
+			
+		}
+		else
+		{
+			System.out.println("Queue is empty");
+			return -1;
+		}
+	}
+	public int next()
+	{
+		if(s2.isEmpty())
+		{
+			while(!s1.isEmpty())
+			{
+				s2.push(s1.pop());
+			}
+		}
+		if(!s2.isEmpty())
+		{
+			return s2.pop();
+		}
+		else
+		{
+			System.out.println("Queue is empty");
+			return -1;
+		}
+	}
+	
+}
+public class Fooddelivery {
+	public static void main(String[] args)
+	{
+		fooddeli order=new fooddeli();
+		order.addorder(1);
+		order.addorder(2);
+		order.addorder(3);
+		int serveitem=order.serve();
+		int nextavailableitem=order.next();
+		
+		System.out.println("the served item is"+ serveitem );
+		System.out.println("the nextavailable item is"+ nextavailableitem );
+		
+		
+	}
+
+}
+
+output:
+the served item is1
+the nextavailable item is2

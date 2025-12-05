@@ -1,0 +1,63 @@
+2.
+package assignment3;
+import java.util.*;
+
+public class circularqueue {
+	static Scanner sc=new Scanner(System.in);
+	public static void main(String[] args)
+	{
+	System.out.println("enter the array size");
+	int size=sc.nextInt();
+	Queue<Integer> queue=new LinkedList<>();
+	System.out.println("you want to resserve the ticket mean press 1 else press 0");
+	int choice=sc.nextInt();
+	if(choice==1)
+	{
+	while(queue.size()<=size)
+	{
+		System.out.println("the No of seats are "+size);
+		System.out.println("enter the number to book the ticket");
+		int seat=sc.nextInt();
+		
+		    queue.add(seat);
+		
+	}
+	if(queue.size()>size)
+	{
+		System.out.println("the queue is ovweflow");
+	}
+	
+	}
+	
+	else if(choice==0)
+	{
+		if(queue.isEmpty())
+		{
+			System.out.println("the queue is underflow");
+			
+		}
+		
+	}
+	}
+	
+}
+
+Output:
+enter the array size
+3
+you want to resserve the ticket mean press 1 else press 0
+1
+the No of seats are 3
+enter the number to book the ticket
+1
+the No of seats are 3
+enter the number to book the ticket
+2
+the No of seats are 3
+enter the number to book the ticket
+3
+the No of seats are 3
+enter the number to book the ticket
+4
+the queue is overflow
+

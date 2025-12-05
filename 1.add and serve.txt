@@ -1,0 +1,31 @@
+1.
+
+package assignment3;
+import java.util.Queue;
+import java.util.*;
+public class stacks {
+	
+	
+	public static void main(String[] args)
+	{
+		Queue<Integer>s1=new LinkedList<>();
+		s1.add(10);
+		s1.add(20);
+		s1.add(30);
+		s1.add(40);
+		s1.add(50);
+		
+		System.out.println("enqueue"+s1);
+		
+		s1.poll();
+		
+		System.out.println("Dequeue"+s1);
+		
+		
+
+	}
+
+
+OUTPUT:
+enqueue[10, 20, 30, 40, 50]
+Dequeue[20, 30, 40, 50]
